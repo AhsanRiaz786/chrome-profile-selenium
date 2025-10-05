@@ -1,0 +1,30 @@
+🚀 CHROME PROFILE SELENIUM - QUICK START
+========================================
+
+For your client on macOS:
+
+1. EXTRACT this folder to their Mac
+2. Open Terminal and navigate to this folder:
+   cd /path/to/chrome-profile-selenium-delivery
+
+3. RUN the setup (one time only):
+   ./setup.sh
+
+4. RUN the automation:
+   ./run.sh
+
+5. OPTIONAL - Test compatibility first:
+   python3 test_compatibility.py
+
+IMPORTANT NOTES:
+- Chrome must be completely closed before running
+- Script preserves all login sessions and cookies
+- Browser stays open after script runs for testing
+- See README.md for detailed instructions
+
+TROUBLESHOOTING:
+- If setup fails: pip3 install selenium webdriver-manager
+- If Chrome won't start: pkill -9 "Google Chrome"
+- For help: check README.md
+
+That's it! 🎉
